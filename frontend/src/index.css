@@ -1,0 +1,34 @@
+:root {
+  --wa-cream: #f5f0e8;
+  --wa-paper: #faf7f2;
+  --wa-rose: #e8b4b8;
+  --wa-mint: #b8d4c8;
+  --wa-butter: #f0e6b8;
+  --wa-teal: #7eb6b3;
+  /* Softer sage for share control — same family as mint/teal */
+  --wa-sage: #9dc4b8;
+  --wa-sage-deep: #6a9e98; /* muted teal, still on-palette */
+  --wa-text: #2c2c2c;
+  --wa-muted: #6b6560;
+  --wa-shadow: 0 10px 28px rgba(44, 44, 44, 0.09);
+  --wa-font-display: 'Playfair Display', Georgia, serif;
+  --wa-font-ui: 'Source Sans 3', system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--wa-font-ui);
+  color: var(--wa-text);
+  background: linear-gradient(165deg, var(--wa-cream) 0%, #ebe4d9 45%, #e3dfd5 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
